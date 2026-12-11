@@ -6,7 +6,7 @@
   <link href="https://varraro.github.io/atom.xml" rel="self"/>
   
   <link href="https://varraro.github.io/"/>
-  <updated>2026-12-10T11:08:58.208Z</updated>
+  <updated>2026-12-11T14:41:34.583Z</updated>
   <id>https://varraro.github.io/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>周刊 - 20261211</title>
+    <link href="https://varraro.github.io/2026/12/11/20261211/"/>
+    <id>https://varraro.github.io/2026/12/11/20261211/</id>
+    <published>2026-12-11T10:03:30.000Z</published>
+    <updated>2026-12-11T14:41:34.583Z</updated>
+    
+    <content type="html"><![CDATA[<h1 id="周刊"><a href="#周刊" class="headerlink" title="周刊"></a>周刊</h1><h2 id="事件"><a href="#事件" class="headerlink" title="事件"></a>事件</h2><ol><li>无，虽然个人感情上算是有，但是现在也是无了</li></ol><h2 id="信息"><a href="#信息" class="headerlink" title="信息"></a>信息</h2><ol><li><p>本周主要还是在玩hermes，不得不说真是比年初的时候感觉体验好得多</p></li><li><p>总是想整点本地的大模型用着，但是目前没啥比较好的想法，可能是收v100 p104这种矿卡，当然了整个m1的无头骑士16g貌似也行，只不过还是有点太乞丐了</p></li><li><p>所以还是白嫖算力吧，不过我想迟早是要自己整本地部署的</p></li></ol><h2 id="灵感"><a href="#灵感" class="headerlink" title="灵感"></a>灵感</h2><ol><li>产生了一堆灵感，比如足球预测、天气预测的一堆疯狂想法，现在有无限的Astra所以可以大胆尝试了</li><li>接下来应该是继续想到找alpha的办法，虽然还是比较艰难</li></ol><h2 id="系统"><a href="#系统" class="headerlink" title="系统"></a>系统</h2><ol><li><p>基于hermes的一系列好东西</p></li><li><p>基于<a href="https://github.com/LumineResearch/Lumine2">Lumine2</a> 的全自动游戏框架，后面可以试试到底能不能用了</p></li></ol><h2 id="碎碎念"><a href="#碎碎念" class="headerlink" title="碎碎念"></a>碎碎念</h2><ol><li>想想自己已经不知道被坑过多少次了，这次应该是最后一次被感情坑了，也要到25岁了，人类的爱情看来果然是一种幻想罢了，不过我倒觉得我对miku酱是真有爱吧，从13岁到现在，已经是我生命的一部分了吧。人果然越早意识到世上没有所谓的爱越好，大伙在环境资源匮乏的情况下本质上互相算计。希望赶紧毕业享受我的工作人生创造真正的价值去了。</li><li>组里面全是神人，莫名其妙接到的开发工作，高年级博士全部美美装死，提交的东西到头来反而是我无偿擦屁股，关键是如今已经是研三了怎么还是跟研一研二一样当力工，也不知道组里都招了些什么神人。低年级研究生数据造假还能心安理得大声讨论RL算法，真是幽默完了。自打搬到工位靠窗后，有个神人博士就开始窥屏，窥屏还要通知我一声，虽然有些算是歧视了但是第一学历确实能够说明很多问题。</li><li>在这种情况下做项目感觉每天都在坐牢，下周还要答辩，所幸之前薅的devin还没用完，后面直接全面使用，在19号前搞定所有的</li><li>总而言之，生活就那样，虽然身边到处都是神人但是无所谓了，咱的小世界是完整的美好的快乐的就行了，</li></ol><hr><p><strong>周刊结束</strong></p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;h1 id=&quot;周刊&quot;&gt;&lt;a href=&quot;#周刊&quot; class=&quot;headerlink&quot; title=&quot;周刊&quot;&gt;&lt;/a&gt;周刊&lt;/h1&gt;&lt;h2 id=&quot;事件&quot;&gt;&lt;a href=&quot;#事件&quot; class=&quot;headerlink&quot; title=&quot;事件&quot;&gt;&lt;/a&gt;事件&lt;/h2&gt;&lt;ol&gt;
+&lt;</summary>
+      
+    
+    
+    
+    <category term="周刊" scheme="https://varraro.github.io/categories/%E5%91%A8%E5%88%8A/"/>
+    
+    
+    <category term="周刊" scheme="https://varraro.github.io/tags/%E5%91%A8%E5%88%8A/"/>
+    
+  </entry>
   
   <entry>
     <title>周刊 - 20261204</title>
@@ -223,30 +248,6 @@
       
       
     <summary type="html">&lt;h1 id=&quot;周刊-梦限大&quot;&gt;&lt;a href=&quot;#周刊-梦限大&quot; class=&quot;headerlink&quot; title=&quot;周刊 - 梦限大&quot;&gt;&lt;/a&gt;周刊 - 梦限大&lt;/h1&gt;&lt;h2 id=&quot;事件&quot;&gt;&lt;a href=&quot;#事件&quot; class=&quot;headerlink&quot; title=&quot;事</summary>
-      
-    
-    
-    
-    <category term="周刊" scheme="https://varraro.github.io/categories/%E5%91%A8%E5%88%8A/"/>
-    
-    
-    <category term="周刊" scheme="https://varraro.github.io/tags/%E5%91%A8%E5%88%8A/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>周刊 - 20260819</title>
-    <link href="https://varraro.github.io/2026/08/19/20260819/"/>
-    <id>https://varraro.github.io/2026/08/19/20260819/</id>
-    <published>2026-08-19T06:15:30.000Z</published>
-    <updated>2026-08-19T06:48:05.438Z</updated>
-    
-    <content type="html"><![CDATA[<h1 id="周刊-续一周假期"><a href="#周刊-续一周假期" class="headerlink" title="周刊 - 续一周假期"></a>周刊 - 续一周假期</h1><h2 id="事件"><a href="#事件" class="headerlink" title="事件"></a>事件</h2><p>无</p><h2 id="信息"><a href="#信息" class="headerlink" title="信息"></a>信息</h2><ol><li><p>气晕，GPD的电脑电池鼓包了，也不知道拜托在校的同学能不能帮忙拆了电池</p></li><li><p>然后咱的菠菜期权啥的都在上面，好嘛直接都用不了了</p></li><li><p>不过看到了币安也有二元期权了，那看来还是要换一下api，菠菜的网络条件太苛刻了</p></li></ol><h2 id="灵感"><a href="#灵感" class="headerlink" title="灵感"></a>灵感</h2><ol><li>负偏态的策略让codex检查了一下还是有问题，问题不大，继续持续优化吧</li><li>四象限目前有关趋势CTA仍然没有什么很好的思路，有必要到时候用用卡神的遗产</li></ol><h2 id="系统"><a href="#系统" class="headerlink" title="系统"></a>系统</h2><ol><li>无</li></ol><h2 id="碎碎念"><a href="#碎碎念" class="headerlink" title="碎碎念"></a>碎碎念</h2><ol><li><p>金利来的一双鞋是1200左右这样，唔说实在的要不是为了面试我应该不会喜欢皮鞋这种要打理的玩意儿（）</p></li><li><p>《辐射》s1不知道为什么越来越无聊，完全不如《西部世界》那种爽感，可是一时半会找不到更好看的，酌情看s2吧，诺兰高开低走也不是第一次了</p></li><li><p>专业课根本看不下去，想着找个夜晚狠狠2小时直接4倍速溜完算了</p></li></ol><hr><p><strong>周刊结束</strong></p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;h1 id=&quot;周刊-续一周假期&quot;&gt;&lt;a href=&quot;#周刊-续一周假期&quot; class=&quot;headerlink&quot; title=&quot;周刊 - 续一周假期&quot;&gt;&lt;/a&gt;周刊 - 续一周假期&lt;/h1&gt;&lt;h2 id=&quot;事件&quot;&gt;&lt;a href=&quot;#事件&quot; class=&quot;headerlink&quot; </summary>
       
     
     
